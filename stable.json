@@ -1,0 +1,4 @@
+{
+  "release": "{\"app\":\"forenoon\",\"macos\":\"26.0\",\"notes\":\"First version with an installer. From now on Forenoon finds and installs new versions by itself.\\n\\n- Plan your day from an inbox, a board and your calendar.\\n- Channels with their own color, calendar and list in Reminders.\\n- Send tasks from your iPhone, and move time blocks there.\\n- Striped calendar events, and a zigzag line where your work day starts and ends.\\n- The window buttons are round when Forenoon is light and your Mac is dark.\",\"sha256\":\"b07d080a76d92eabecb2bff9525fb0f69c27d334a4073ecc4e01c12a9844a98a\",\"size\":9865871,\"url\":\"https://github.com/supunbuddhika/forenoon-releases/releases/download/v0.2.0/Forenoon-0.2.0.zip\",\"version\":\"0.2.0\"}",
+  "signature": "f1dd536be542fe165a131684c398d9cf8ff19289dd196ae3f7a519b4fb21b45ac19b49b607a46f9985fdc400762243da750a60d3262d8ae747a6a96985227f05"
+}
