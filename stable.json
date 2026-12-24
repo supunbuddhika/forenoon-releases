@@ -1,4 +1,4 @@
 {
-  "release": "{\"app\":\"forenoon\",\"macos\":\"26.0\",\"notes\":\"- Goals have more room, and show their tasks. Drop a task on a goal to link them.\\n- After you change a repeating task, choose whether only this one changes, the future ones too, or all.\\n- The tasks of a day are in the order of their times, and the completed ones have a label.\",\"sha256\":\"495041974b6c60effea757fc2c113713495fc68c105952d0e4acdd4844e21e3e\",\"size\":51711211,\"url\":\"https://github.com/supunbuddhika/forenoon-releases/releases/download/v0.3.1/Forenoon-0.3.1.zip\",\"version\":\"0.3.1\"}",
-  "signature": "b1ec4fe12dfa68c2c8b88e062e845b527a5c1b670fc350cad7bf00d632e8d7158cf6ca3b2364a317e569ef50067f50f3ccd4b18ebb07331c86741bdbc3a8a60d"
+  "release": "{\"app\":\"forenoon\",\"macos\":\"26.0\",\"notes\":\"- “Done by” is when your last task ends on the calendar, and “free” is what is left of your work day after your tasks and events.\",\"sha256\":\"db525e6038dd4ca44fb4fafc1fef2231a33c9229458ef48451f16edd20f78c4b\",\"size\":51714987,\"url\":\"https://github.com/supunbuddhika/forenoon-releases/releases/download/v0.3.2/Forenoon-0.3.2.zip\",\"version\":\"0.3.2\"}",
+  "signature": "3642b4c339731423c6b0d8338d860442c0f26519478ac046e5d2fc2d088e453ab246a9b12b725688793ebd535b792b8c307c4785a406b3eb31e38fce4d628a07"
 }
